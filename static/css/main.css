@@ -1,0 +1,40 @@
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 50%;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+.form {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+#content {
+    width: 300px;
+    padding: 5px;
+}
+.content {
+    background-color:;
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+body {
+    background-image: url("/static/img/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

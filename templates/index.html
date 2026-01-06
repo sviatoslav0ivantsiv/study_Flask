@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block head %}
+<title ></title> <!-- Ваш коментар тут ! Майстер завдань -->
+{% endblock %}
+
+{% block body %}
+<div class="content">
+    <h1 style="text-align: center;">Task Master</h1> <!-- Ваш коментар тут ! Майстер завдань -->
+    {% if tasks|length < 1 %}
+    <h4 style="text-align: center;">There are no tasks. Create one below!</h4> <!-- Ваш коментар тут !  -->
+    {% else %}
+
+    <table>
+        <tr>
+            <th> Task </th> <!-- Ваш коментар тут ! Завдання -->
+            <th> Added </th> <!-- Ваш коментар тут ! Додано -->
+            <th> Actions </th> <!-- Ваш коментар тут ! Дії -->
+        </tr>
+        {% for task in tasks %} <!-- Ваш коментар тут !  -->
+            <tr>
+                <td>{{ task.content }}</td> <!-- Ваш коментар тут !  -->
+                <td>{{ task.date_created.date() }}</td> <!-- Ваш коментар тут !  -->
+                <td>
+                    <a href="/delete/{{task.id}}">Delete</a> <!-- Ваш коментар тут ! Видалити -->
+                    <br>
+                    <a href="/update/{{task.id}}">Update</a> <!-- Ваш коментар тут ! Оновлення -->
+                </td>
+            </tr>
+        {% endfor %} <!-- Ваш коментар тут !  -->
+    </table>
+    {% endif %}
+
+    <div class="form">
+        <form action="/" method="POST">
+            <input type="text" name="content" id="content">
+            <input type="submit" value="Add Task"> <!-- Ваш коментар тут ! Додати завдання -->
+        </form>
+    </div>
+</div>
+{% endblock %}
+
+<!-- Додивився до 33.50 хв. Налаштування кнопки видалення завдання -->

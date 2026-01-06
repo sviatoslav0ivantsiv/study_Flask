@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block head %}
+<title ></title> <!-- Ваш коментар тут ! Майстер завдань -->
+{% endblock %}
+
+{% block body %}
+<div class="content">
+    <h1 style="text-align: center;">Update Task</h1> <!-- Ваш коментар тут ! Майстер завдань -->
+
+    <div class="form">
+        <form action="/update/{{task.id}}" method="POST">
+            <input type="text" name="content" id="content" value = "{{task.content}}">
+            <input type="submit" value="Update"> <!-- Ваш коментар тут ! Додати завдання -->
+        </form>
+    </div>
+</div>
+{% endblock %}
+
+<!-- Додивився до 33.50 хв. Налаштування кнопки видалення завдання -->
